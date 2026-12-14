@@ -4,6 +4,15 @@ Small, commented PHP snippets I use when speeding up WordPress, Elementor and Wo
 
 No settings page, no tracking, no upsell. Copy the ones you need.
 
+## Start here
+
+New to this? Read these two pages first. They explain everything in plain words.
+
+1. **[Step-by-step guide](docs/GUIDE.md):** backup, staging, measure, install, test, go live, undo.
+2. **[What each snippet does, and why](docs/SNIPPETS.md):** the problem it fixes, how it works, how to check if you need it, how to check it worked, and when to skip it.
+
+Plans for new snippets are in the [roadmap](ROADMAP.md).
+
 ## The snippets
 
 | Snippet | What it does | Safe for |
@@ -19,14 +28,20 @@ No settings page, no tracking, no upsell. Copy the ones you need.
 | [woocommerce-cart-fragments](snippets/woocommerce-cart-fragments.php) | Stops the cart fragments AJAX call when the cart is empty | WooCommerce stores |
 | [woocommerce-assets-only-on-shop](snippets/woocommerce-assets-only-on-shop.php) | Loads WooCommerce CSS/JS only on shop pages | Stores with products only on shop pages |
 
-## How to install
+Each name links to the code. The full explanation of each one is in [docs/SNIPPETS.md](docs/SNIPPETS.md).
 
-**Option 1: one snippet at a time.** Paste the code (without the opening `<?php`) into the free [Code Snippets](https://wordpress.org/plugins/code-snippets/) plugin, or into your child theme's `functions.php`.
+## How to install (short version)
 
-**Option 2: all of them as a must-use plugin.**
+The [step-by-step guide](docs/GUIDE.md) explains every step in detail. In short:
+
+**Option 1: one snippet at a time (easiest).** Install the free [Code Snippets](https://wordpress.org/plugins/code-snippets/) plugin, then paste the code of one snippet without the opening `<?php` line. You can also use your child theme's `functions.php`.
+
+**Option 2: all of them as a must-use plugin (developers).**
 1. Copy `ua-speed-snippets.php` and the `snippets` folder into `wp-content/mu-plugins/`.
-2. Open `ua-speed-snippets.php` and set each snippet to `true` or `false`.
+2. Every snippet starts **off**. Open `ua-speed-snippets.php` and set the ones you want to `true`, one at a time.
 3. Must-use plugins load automatically. There is nothing to activate.
+
+**To undo:** turn the snippet off, or rename `ua-speed-snippets.php` to `ua-speed-snippets.off`. No snippet deletes data when you turn it on.
 
 ## Before you add anything
 

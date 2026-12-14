@@ -11,18 +11,21 @@
  *
  * How to use as a must-use plugin:
  * 1. Copy this file and the "snippets" folder into wp-content/mu-plugins/.
- * 2. Set each snippet below to true or false.
+ * 2. Every snippet is off (false). Turn on one at a time (true) and test.
  * 3. Test the site (front end, cart, checkout, editor) before going live.
+ *
+ * What each snippet does: docs/SNIPPETS.md
+ * Step-by-step guide:     docs/GUIDE.md
  */
 
 defined( 'ABSPATH' ) || exit;
 
 $ua_speed_snippets = array(
-	'disable-emojis'                  => true,
-	'clean-wp-head'                   => true,
-	'dashicons-logged-in-only'        => true,
-	'limit-post-revisions'            => true,
-	'heartbeat-control'               => true,
+	'disable-emojis'                  => false,
+	'clean-wp-head'                   => false,
+	'dashicons-logged-in-only'        => false,
+	'limit-post-revisions'            => false,
+	'heartbeat-control'               => false,
 	'remove-jquery-migrate'           => false, // Test first.
 	'defer-scripts'                   => false, // Add handles via the ua_defer_script_handles filter.
 	'preload-featured-image'          => false, // Only if the featured image shows above the fold.
