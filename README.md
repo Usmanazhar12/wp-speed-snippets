@@ -13,6 +13,8 @@ New to this? Read these two pages first. They explain everything in plain words.
 
 Plans for new snippets are in the [roadmap](ROADMAP.md).
 
+Prefer one long read? The article [10 small PHP snippets that make WordPress lighter (and when NOT to use them)](https://dev.to/usmanazhar_dev/10-small-php-snippets-that-make-wordpress-lighter-and-when-not-to-use-them-37be) on dev.to walks through all ten.
+
 ## The snippets
 
 | Snippet | What it does | Safe for |
